@@ -4,6 +4,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 
 ## Data science links
 
+[Data Science with R: how do I start?](https://www.jessemaegan.com/post/data-science-with-r-how-do-i-start/)<br />
 [R for Data science curriculum (Stanford course)](https://dcl-2017-04.github.io/curriculum/upcoming.html)<br />
 [R for Data Science](http://r4ds.had.co.nz/introduction.html) <br />
 [Learning Python For Data Science - Data Science Central](http://www.datasciencecentral.com/profiles/blogs/learning-python-for-data-science?utm_content=buffer07f2f&utm_medium=social&utm_source=linkedin.com&utm_campaign=buffer)<br /> 
