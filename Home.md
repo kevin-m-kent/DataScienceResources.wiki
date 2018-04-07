@@ -30,7 +30,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [Calculate OLS regression manually using matrix algebra in R | the Tarzan](https://thetarzan.wordpress.com/2011/06/13/calculate-ols-regression-manually-using-matrix-algebra-in-r/) <br /> 
 
 ## Regex
-[R: Pattern Matching and Replacement](https://stat.ethz.ch/R-manual/R-devel/library/base/html/grep.html)
+[R: Pattern Matching and Replacement](https://stat.ethz.ch/R-manual/R-devel/library/base/html/grep.html) <br /> 
 [Regular Expressions in R](http://stat545.com/block022_regular-expression.html) <br /> 
 
 ## Data Management and Process
