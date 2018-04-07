@@ -55,7 +55,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [Effective Python: 59 Specific Ways to Write Better Python](https://www.amazon.com/Effective-Python-Specific-Software-Development/dp/0134034287) <br /> 
 [R for Data Science](http://r4ds.had.co.nz/)  <br /> 
 [Discovering statistics using r](https://www.amazon.com/s/?ie=UTF8&keywords=discovering+statistics+using+r&tag=hydsma-20&index=aps&hvadid=177130099427&hvpos=1t1&hvnetw=g&hvrand=3361437917388320038&hvpone=&hvptwo=&hvqmt=e&hvdev=m&hvdvcmdl=&hvlocint=&hvlocphy=9002017&hvtargid=aud-344728236670:kwd-39746168622&ref=pd_sl_75oci8eilb_e&gclid=CjwKCAiA9f7QBRBpEiwApLGUiq9tArWsRrxQg5-oWvLIqN88lslSVKx_m7QvQheCbkI10EPd94YhvBoC3usQAvD_BwE) <br /> 
-[Learning Statistics with R](http://www.compcogscisydney.com/learning-statistics-with-r.html)
+[Learning Statistics with R](http://www.compcogscisydney.com/learning-statistics-with-r.html)  <br /> 
 [An R Companion to Applied Regression ](https://www.amazon.com/R-Companion-Applied-Regression/dp/141297514X/ref=nodl_) <br /> 
 [Python for Data Analysis: Data Wrangling with Pandas, NumPy, and IPython](https://www.amazon.com/Python-Data-Analysis-Wrangling-IPython/dp/1449319793) <br /> 
 [Python for Data Analysis - O'Reilly Media](http://shop.oreilly.com/product/0636920023784.do) <br /> 
