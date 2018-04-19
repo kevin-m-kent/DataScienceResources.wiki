@@ -45,6 +45,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [Build an instant Twitter dashboard, with just a little code](https://pushpullfork.com/build-an-instant-twitter-dashboard-with-just-a-little-code/) <br /> 
 [Best practices for presenting plots ](http://www.ninajensen.net/how-to-avoid-the-most-common-mistakes-scientists-make-when-they-present-plots/) <br /> 
 [D3 tutorial list](https://github.com/d3/d3/wiki/Tutorials) <br /> 
+[Network Visualization in R](http://kateto.net/network-visualization) <br /> 
 
 ## Presenting Findings
 [R Markdown](http://rmarkdown.rstudio.com/index.html) <br /> 
