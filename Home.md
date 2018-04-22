@@ -52,7 +52,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [Getting started with R-Markdown ](https://github.com/rstudio/webinars/tree/master/12-Getting-started-with-R-Markdown) <br /> 
 
 ## Interesting Projects
-[Mapping your Google Location History with R] (https://www.r-bloggers.com/how-to-map-your-google-location-history-with-r/) <br />
+[Mapping your Google Location History with R](https://www.r-bloggers.com/how-to-map-your-google-location-history-with-r/) <br />
 
 ## Books
 [10 Free Machine Learning books - Data Science Central](https://www.datasciencecentral.com/profiles/blogs/10-free-machine-learning-books) <br /> 
