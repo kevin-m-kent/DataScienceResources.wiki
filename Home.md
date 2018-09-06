@@ -14,6 +14,9 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [My Data Science Master’s](https://medium.com/@davidventuri/i-dropped-out-of-school-to-create-my-own-data-science-master-s-here-s-my-curriculum-1b400dcee412) <br /> 
 [Every Intro Data Science on the Internet, Ranked](https://medium.freecodecamp.org/i-ranked-all-the-best-data-science-intro-courses-based-on-thousands-of-data-points-db5dc7e3eb8e) <br /> 
 
+## Open Datasets
+[Google Dataset Search] (https://toolbox.google.com/datasetsearch) <br /> 
+
 ## Feature Extraction
 [The Fundamental Difference Between Principal Component Analysis and Factor Analysis](http://www.theanalysisfactor.com/the-fundamental-difference-between-principal-component-analysis-and-factor-analysis/) <br /> 
 [Principal components analysis and exploratory factor analysis ](http://hosted.jalt.org/test/PDF/Brown29.pdf)
