@@ -13,6 +13,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [DSC Data Science Search Engine - Data Science Central](https://www.datasciencecentral.com/page/search?q=free+books) <br /> 
 [My Data Science Master’s](https://medium.com/@davidventuri/i-dropped-out-of-school-to-create-my-own-data-science-master-s-here-s-my-curriculum-1b400dcee412) <br /> 
 [Every Intro Data Science on the Internet, Ranked](https://medium.freecodecamp.org/i-ranked-all-the-best-data-science-intro-courses-based-on-thousands-of-data-points-db5dc7e3eb8e) <br /> 
+[R Studio Cheat Sheets](https://www.rstudio.com/resources/cheatsheets/) <br />
 
 ## Open Datasets
 [Google Dataset Search](https://toolbox.google.com/datasetsearch) <br /> 
