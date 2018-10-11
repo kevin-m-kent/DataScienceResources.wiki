@@ -44,8 +44,8 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [Readings in data science ](https://github.com/hadley/stats337/blob/master/README.md) <br /> 
 
 ## Visualization
-[Scott Murray D3 Tutorial](http://alignedleft.com/tutorials/d3/)
-[Ggplot tutorial](http://tutorials.iq.harvard.edu/R/Rgraphics/Rgraphics.html#geometric_objects_and_aesthetics)
+[Scott Murray D3 Tutorial](http://alignedleft.com/tutorials/d3/) <br />
+[Ggplot tutorial](http://tutorials.iq.harvard.edu/R/Rgraphics/Rgraphics.html#geometric_objects_and_aesthetics)  <br />
 [Build an instant Twitter dashboard, with just a little code](https://pushpullfork.com/build-an-instant-twitter-dashboard-with-just-a-little-code/) <br /> 
 [Best practices for presenting plots ](http://www.ninajensen.net/how-to-avoid-the-most-common-mistakes-scientists-make-when-they-present-plots/) <br /> 
 [D3 tutorial list](https://github.com/d3/d3/wiki/Tutorials) <br /> 
