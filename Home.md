@@ -2,6 +2,8 @@
 
 The first one almost goes without saying but...[datacamp](datacamp.com). That's an essential.
 
+[Github for Poets](https://www.youtube.com/watch?v=BCQHnlnPusY) <br />
+
 ## Data science links
 
 [Data Science with R: how do I start?](https://www.jessemaegan.com/post/data-science-with-r-how-do-i-start/)<br />
