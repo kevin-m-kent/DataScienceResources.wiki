@@ -60,6 +60,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [Mapping your Google Location History with R](https://www.r-bloggers.com/how-to-map-your-google-location-history-with-r/) <br />
 
 ## Books
+[Visualization Analysis & Design](https://www.amazon.com/Visualization-Analysis-Design-AK-Peters/dp/1466508914) <br />
 [Text Mining with R](https://www.tidytextmining.com/) <br />
 [10 Free Machine Learning books - Data Science Central](https://www.datasciencecentral.com/profiles/blogs/10-free-machine-learning-books) <br /> 
 [Fluent Python - O'Reilly Media](http://shop.oreilly.com/product/0636920032519.do) <br /> 
