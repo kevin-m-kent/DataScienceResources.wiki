@@ -9,12 +9,9 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [Data Science with R: how do I start?](https://www.jessemaegan.com/post/data-science-with-r-how-do-i-start/)<br />
 [R for Data science curriculum (Stanford course)](https://dcl-2017-04.github.io/curriculum/upcoming.html)<br />
 [R for Data Science](http://r4ds.had.co.nz/introduction.html) <br />
-[Learning Python For Data Science - Data Science Central](http://www.datasciencecentral.com/profiles/blogs/learning-python-for-data-science?utm_content=buffer07f2f&utm_medium=social&utm_source=linkedin.com&utm_campaign=buffer)<br /> 
 [How to Become a Data Scientist - On your own - Data Science Central](http://www.datasciencecentral.com/profiles/blogs/how-to-become-a-data-scientist-for-free?utm_content=buffer665ec&utm_medium=social&utm_source=linkedin.com&utm_campaign=buffer) <br />
 [The best Data Science courses on the internet, ranked by your reviews](https://medium.freecodecamp.org/the-best-data-science-courses-on-the-internet-ranked-by-your-reviews-6dc5b910ea40) <br /> 
-[DSC Data Science Search Engine - Data Science Central](https://www.datasciencecentral.com/page/search?q=free+books) <br /> 
 [My Data Science Master’s](https://medium.com/@davidventuri/i-dropped-out-of-school-to-create-my-own-data-science-master-s-here-s-my-curriculum-1b400dcee412) <br /> 
-[Every Intro Data Science on the Internet, Ranked](https://medium.freecodecamp.org/i-ranked-all-the-best-data-science-intro-courses-based-on-thousands-of-data-points-db5dc7e3eb8e) <br /> 
 [R Studio Cheat Sheets](https://www.rstudio.com/resources/cheatsheets/) <br />
 
 ## Open Datasets
