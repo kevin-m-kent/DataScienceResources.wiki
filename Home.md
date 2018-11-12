@@ -59,7 +59,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [R Markdown](http://rmarkdown.rstudio.com/index.html) <br /> 
 [Getting started with R-Markdown ](https://github.com/rstudio/webinars/tree/master/12-Getting-started-with-R-Markdown) <br /> 
 
-##R Community 
+## R Community 
 [TidyTuesday] (https://github.com/rfordatascience/tidytuesday) <br/ >
 
 ## Blogging
