@@ -62,6 +62,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 ## Blogging
 [Jekyll](https://jekyllrb.com/) <br/>
 [How to set up your own R blog with Github pages and Jekyll Bootstrap](https://shiring.github.io/blogging/2016/12/04/diy_your_own_blog) <br/>
+[Categories and Tags on Jekyll](https://blog.webjeda.com/jekyll-categories/) <br/>
 
 ## Interesting Projects
 [Mapping your Google Location History with R](https://www.r-bloggers.com/how-to-map-your-google-location-history-with-r/) <br />
