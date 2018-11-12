@@ -59,6 +59,10 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [R Markdown](http://rmarkdown.rstudio.com/index.html) <br /> 
 [Getting started with R-Markdown ](https://github.com/rstudio/webinars/tree/master/12-Getting-started-with-R-Markdown) <br /> 
 
+## Blogging
+[Jekyll](https://jekyllrb.com/) <br/>
+[How to set up your own R blog with Github pages and Jekyll Bootstrap](https://shiring.github.io/blogging/2016/12/04/diy_your_own_blog) <br/>
+
 ## Interesting Projects
 [Mapping your Google Location History with R](https://www.r-bloggers.com/how-to-map-your-google-location-history-with-r/) <br />
 
