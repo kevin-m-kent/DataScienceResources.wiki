@@ -17,6 +17,9 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 ## Open Datasets
 [Google Dataset Search](https://toolbox.google.com/datasetsearch) <br /> 
 
+## Scraping and API Interaction
+[Twitter API with R](https://medium.com/@GalarnykMichael/accessing-data-from-twitter-api-using-r-part1-b387a1c7d3e) <br/>
+
 ## Feature Extraction
 [The Fundamental Difference Between Principal Component Analysis and Factor Analysis](http://www.theanalysisfactor.com/the-fundamental-difference-between-principal-component-analysis-and-factor-analysis/) <br /> 
 [Principal components analysis and exploratory factor analysis ](http://hosted.jalt.org/test/PDF/Brown29.pdf)
