@@ -55,6 +55,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [Network Visualization in R](http://kateto.net/network-visualization) <br /> 
 [Sankey Graphs](http://sankeymatic.com/) <br />
 [R Studio's D3 Resources](https://rstudio.github.io/r2d3/articles/learning_d3.html) <br />
+[Data Wrapper](https://www.datawrapper.de/) <br />
 
 ## Presenting Findings
 [R Markdown](http://rmarkdown.rstudio.com/index.html) <br /> 
