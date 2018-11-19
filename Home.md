@@ -7,7 +7,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 ## Data science links
 
 [Data Science with R: how do I start?](https://www.jessemaegan.com/post/data-science-with-r-how-do-i-start/)<br />
-[What’s the best way to learn the programming language R? (Preferably, for free)](https://qz.com/1464525/whats-the-best-way-to-learn-the-programming-language-r-preferably-for-free/)
+[What’s the best way to learn the programming language R? (Preferably, for free)](https://qz.com/1464525/whats-the-best-way-to-learn-the-programming-language-r-preferably-for-free/) <br />
 [R for Data science curriculum (Stanford course)](https://dcl-2017-04.github.io/curriculum/upcoming.html)<br />
 [R for Data Science](http://r4ds.had.co.nz/introduction.html) <br />
 [How to Become a Data Scientist - On your own - Data Science Central](http://www.datasciencecentral.com/profiles/blogs/how-to-become-a-data-scientist-for-free?utm_content=buffer665ec&utm_medium=social&utm_source=linkedin.com&utm_campaign=buffer) <br />
