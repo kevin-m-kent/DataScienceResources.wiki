@@ -4,7 +4,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 
 [Github for Poets](https://www.youtube.com/watch?v=BCQHnlnPusY) <br />
 
-## Data science links
+## Learning R (general)
 
 [Data Science with R: how do I start?](https://www.jessemaegan.com/post/data-science-with-r-how-do-i-start/)<br />
 [What’s the best way to learn the programming language R? (Preferably, for free)](https://qz.com/1464525/whats-the-best-way-to-learn-the-programming-language-r-preferably-for-free/) <br />
