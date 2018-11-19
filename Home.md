@@ -20,6 +20,9 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 ## Scraping and API Interaction
 [Twitter API with R](https://medium.com/@GalarnykMichael/accessing-data-from-twitter-api-using-r-part1-b387a1c7d3e) <br/>
 
+## Database Querying 
+[Stanford Database Course](https://lagunita.stanford.edu/courses/DB/2014/SelfPaced/about) 
+
 ## Feature Extraction
 [The Fundamental Difference Between Principal Component Analysis and Factor Analysis](http://www.theanalysisfactor.com/the-fundamental-difference-between-principal-component-analysis-and-factor-analysis/) <br /> 
 [Principal components analysis and exploratory factor analysis ](http://hosted.jalt.org/test/PDF/Brown29.pdf)
