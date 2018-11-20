@@ -75,9 +75,6 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [Tags on Jekyll and GitHub pages](http://longqian.me/2017/02/09/github-jekyll-tag/) <br/>
 [Pygment CSS for Code Highlighting](https://github.com/richleland/pygments-css) <br/>
 
-## Interesting Projects
-[Mapping your Google Location History with R](https://www.r-bloggers.com/how-to-map-your-google-location-history-with-r/) <br />
-
 ## Books
 [Visualization Analysis & Design](https://www.amazon.com/Visualization-Analysis-Design-AK-Peters/dp/1466508914) <br />
 [Text Mining with R](https://www.tidytextmining.com/) <br />
