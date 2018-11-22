@@ -20,6 +20,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 
 ## Scraping and API Interaction
 [Twitter API with R](https://medium.com/@GalarnykMichael/accessing-data-from-twitter-api-using-r-part1-b387a1c7d3e) <br/>
+[#RTutorial: Using R to Harvest the Twitter STREAM API](http://politicaldatascience.blogspot.com/2015/12/rtutorial-using-r-to-harvest-twitter.html) <br />
 
 ## Database Querying 
 [Stanford Database Course](https://lagunita.stanford.edu/courses/DB/2014/SelfPaced/about) 
