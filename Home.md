@@ -49,6 +49,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [FAIR Data Management](http://info.hsls.pitt.edu/updatereport/?p=9493) <br /> 
 [CRISP-DM Process](https://www.sv-europe.com/crisp-dm-methodology/#businessunderstanding) <br /> 
 [Readings in data science ](https://github.com/hadley/stats337/blob/master/README.md) <br /> 
+[Data Organization in Spreadsheets](https://www.tandfonline.com/doi/abs/10.1080/00031305.2017.1375989) <br />
 
 ## Visualization
 [Gallery of ggplot2 plots](http://r-statistics.co/Top50-Ggplot2-Visualizations-MasterList-R-Code.html) <br />
