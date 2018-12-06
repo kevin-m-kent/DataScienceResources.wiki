@@ -51,7 +51,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [Readings in data science ](https://github.com/hadley/stats337/blob/master/README.md) <br /> 
 [Data Organization in Spreadsheets](https://www.tandfonline.com/doi/abs/10.1080/00031305.2017.1375989) <br />
 
-##Wrangling 
+## Wrangling 
 [Ordering categories within ggplot2 facets](https://drsimonj.svbtle.com/ordering-categories-within-ggplot2-facets)<br />
 
 ## Visualization
