@@ -51,6 +51,9 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [Readings in data science ](https://github.com/hadley/stats337/blob/master/README.md) <br /> 
 [Data Organization in Spreadsheets](https://www.tandfonline.com/doi/abs/10.1080/00031305.2017.1375989) <br />
 
+##Wrangling 
+[Ordering categories within ggplot2 facets](https://drsimonj.svbtle.com/ordering-categories-within-ggplot2-facets)<br />
+
 ## Visualization
 [Gallery of ggplot2 plots](http://r-statistics.co/Top50-Ggplot2-Visualizations-MasterList-R-Code.html) <br />
 [Scott Murray D3 Tutorial](http://alignedleft.com/tutorials/d3/) <br />
