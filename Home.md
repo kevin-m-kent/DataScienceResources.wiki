@@ -1,4 +1,4 @@
-# Welcome to my DataScienceResources wiki!
+# Welcome to my Data Science Resources wiki!
 
 The first one almost goes without saying but...[datacamp](datacamp.com). That's an essential.
 
