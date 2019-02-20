@@ -2,8 +2,6 @@
 
 The first one almost goes without saying but...[datacamp](datacamp.com). That's an essential.
 
-[Github for Poets](https://www.youtube.com/watch?v=BCQHnlnPusY) <br />
-
 ## Learning R (general)
 
 [Data Science with R: how do I start?](https://www.jessemaegan.com/post/data-science-with-r-how-do-i-start/)<br />
@@ -14,6 +12,9 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [The best Data Science courses on the internet, ranked by your reviews](https://medium.freecodecamp.org/the-best-data-science-courses-on-the-internet-ranked-by-your-reviews-6dc5b910ea40) <br /> 
 [My Data Science Master’s](https://medium.com/@davidventuri/i-dropped-out-of-school-to-create-my-own-data-science-master-s-here-s-my-curriculum-1b400dcee412) <br /> 
 [R Studio Cheat Sheets](https://www.rstudio.com/resources/cheatsheets/) <br />
+
+## Git and Github 
+[Github for Poets](https://www.youtube.com/watch?v=BCQHnlnPusY) <br />
 
 ## Open Datasets
 [Google Dataset Search](https://toolbox.google.com/datasetsearch) <br /> 
