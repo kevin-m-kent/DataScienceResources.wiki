@@ -25,6 +25,9 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 ## Database Querying 
 [Stanford Database Course](https://lagunita.stanford.edu/courses/DB/2014/SelfPaced/about) 
 
+## NLP
+[An overview of the NLP ecosystem in R](http://www.bnosac.be/index.php/blog/87-an-overview-of-the-nlp-ecosystem-in-r-nlproc-textasdata?utm_medium=email&utm_source=topic+optin&utm_campaign=awareness&utm_content=20190220+data+nl&mkt_tok=eyJpIjoiT1RCbU9EVTJNakF5TmpReSIsInQiOiJIT2lGN211b2FJOCt1NG9LeGlVaVlYOGRTeGJGUDV0ZVwvMDV1UlJWdU5sUVlhVXFNUmRBQ1RvclpuM3EzcGVCN0N6d3NqaGlySnUxQXlxa1wvaXZtVWE5NnZYZTFxTGRCbjBGZ3BjNzkyUDJsYm1nS1RjVFc3QktzakE0am1MN3R4In0%3D)
+
 ## Feature Extraction
 [The Fundamental Difference Between Principal Component Analysis and Factor Analysis](http://www.theanalysisfactor.com/the-fundamental-difference-between-principal-component-analysis-and-factor-analysis/) <br /> 
 [Principal components analysis and exploratory factor analysis ](http://hosted.jalt.org/test/PDF/Brown29.pdf)
