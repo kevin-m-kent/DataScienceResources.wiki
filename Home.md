@@ -78,6 +78,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 
 ## R Community 
 [TidyTuesday](https://github.com/rfordatascience/tidytuesday) <br/>
+[R for Data Science Online Community](https://www.rfordatasci.com/)<br />
 
 ## Blogging
 [Jekyll](https://jekyllrb.com/) <br/>
