@@ -57,6 +57,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 
 ## Wrangling 
 [Ordering categories within ggplot2 facets](https://drsimonj.svbtle.com/ordering-categories-within-ggplot2-facets)<br />
+[Visualizing Incomplete and Missing Data](https://flowingdata.com/2018/01/30/visualizing-incomplete-and-missing-data/)<br />
 
 ## Visualization
 [Gallery of ggplot2 plots](http://r-statistics.co/Top50-Ggplot2-Visualizations-MasterList-R-Code.html) <br />
