@@ -44,6 +44,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [Which linear model is best? | Real Data](https://realdataweb.wordpress.com/2017/05/10/which-linear-model-is-best/) <br /> 
 [The Fundamental Difference Between Principal Component Analysis and Factor Analysis](http://www.theanalysisfactor.com/the-fundamental-difference-between-principal-component-analysis-and-factor-analysis/) <br /> 
 [Calculate OLS regression manually using matrix algebra in R | the Tarzan](https://thetarzan.wordpress.com/2011/06/13/calculate-ols-regression-manually-using-matrix-algebra-in-r/) <br /> 
+[K-means R tutorial](https://uc-r.github.io/kmeans_clustering)  <br />
 
 ## Regex
 [R: Pattern Matching and Replacement](https://stat.ethz.ch/R-manual/R-devel/library/base/html/grep.html) <br /> 
