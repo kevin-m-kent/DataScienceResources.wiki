@@ -94,3 +94,4 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [Visualization Analysis & Design](https://www.amazon.com/Visualization-Analysis-Design-AK-Peters/dp/1466508914) <br />
 [Text Mining with R](https://www.tidytextmining.com/) <br />
 [Python for Data Analysis - O'Reilly Media](http://shop.oreilly.com/product/0636920023784.do) <br /> 
+[R for Data Science](http://r4ds.had.co.nz/)  <br /> 
