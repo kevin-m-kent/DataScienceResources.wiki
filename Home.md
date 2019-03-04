@@ -73,6 +73,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [Data Wrapper](https://www.datawrapper.de/) <br />
 [ComplexHeatmap Complete Reference](https://jokergoo.github.io/ComplexHeatmap-reference/book/index.html) <br />
 [Viz Palette](https://projects.susielu.com/viz-palette) <br />
+[The Data Visualisation Catalogue](https://datavizcatalogue.com/index.html) <br />
 
 ## Presenting Findings
 [R Markdown](http://rmarkdown.rstudio.com/index.html) <br /> 
