@@ -4,6 +4,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 
 ## Learning R (general)
 
+[R for Data Science](http://r4ds.had.co.nz/)  <br /> 
 [Data Science with R: how do I start?](https://www.jessemaegan.com/post/data-science-with-r-how-do-i-start/)<br />
 [What’s the best way to learn the programming language R? (Preferably, for free)](https://qz.com/1464525/whats-the-best-way-to-learn-the-programming-language-r-preferably-for-free/) <br />
 [R for Data science curriculum (Stanford course)](https://dcl-2017-04.github.io/curriculum/upcoming.html)<br />
@@ -92,5 +93,4 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 ## Books
 [Visualization Analysis & Design](https://www.amazon.com/Visualization-Analysis-Design-AK-Peters/dp/1466508914) <br />
 [Text Mining with R](https://www.tidytextmining.com/) <br />
-[R for Data Science](http://r4ds.had.co.nz/)  <br /> 
 [Python for Data Analysis - O'Reilly Media](http://shop.oreilly.com/product/0636920023784.do) <br /> 
