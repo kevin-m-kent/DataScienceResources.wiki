@@ -17,6 +17,8 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 ## Data Management, File Structure, Version Control
 [Github for Poets](https://www.youtube.com/watch?v=BCQHnlnPusY) <br />
 [Software Carpentry: Data Management](https://v4.software-carpentry.org/data/mgmt.html) <br />
+[Guerrilla Analytics](http://guerrilla-analytics.net/) <br />
+[Cookiecutter Datascience](https://drivendata.github.io/cookiecutter-data-science/) <br />
 
 ## Open Datasets
 [Google Dataset Search](https://toolbox.google.com/datasetsearch) <br /> 
