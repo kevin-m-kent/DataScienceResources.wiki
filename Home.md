@@ -14,7 +14,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [My Data Science Master’s](https://medium.com/@davidventuri/i-dropped-out-of-school-to-create-my-own-data-science-master-s-here-s-my-curriculum-1b400dcee412) <br /> 
 [R Studio Cheat Sheets](https://www.rstudio.com/resources/cheatsheets/) <br />
 
-##Data Management, File Structure, Version Control
+## Data Management, File Structure, Version Control
 [Github for Poets](https://www.youtube.com/watch?v=BCQHnlnPusY) <br />
 [Software Carpentry: Data Management](https://v4.software-carpentry.org/data/mgmt.html) <br />
 
