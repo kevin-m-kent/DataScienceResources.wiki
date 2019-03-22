@@ -19,6 +19,7 @@ The first one almost goes without saying but...[datacamp](datacamp.com). That's 
 [Software Carpentry: Data Management](https://v4.software-carpentry.org/data/mgmt.html) <br />
 [Guerrilla Analytics](http://guerrilla-analytics.net/) <br />
 [Cookiecutter Datascience](https://drivendata.github.io/cookiecutter-data-science/) <br />
+[Nice R Code](https://nicercode.github.io/blog/2013-04-05-projects/) <br />
 
 ## Open Datasets
 [Google Dataset Search](https://toolbox.google.com/datasetsearch) <br /> 
