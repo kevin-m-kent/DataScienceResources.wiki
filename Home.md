@@ -90,6 +90,8 @@
 [R for Data Science Online Community](https://www.rfordatasci.com/)<br />
 
 ## Blogging
+[Blogdown package](https://github.com/rstudio/blogdown) <br/>
+[Blogdown book](https://bookdown.org/yihui/blogdown/) <br/>
 [Jekyll](https://jekyllrb.com/) <br/>
 [How to set up your own R blog with Github pages and Jekyll Bootstrap](https://shiring.github.io/blogging/2016/12/04/diy_your_own_blog) <br/>
 [Tags on Jekyll and GitHub pages](http://longqian.me/2017/02/09/github-jekyll-tag/) <br/>
