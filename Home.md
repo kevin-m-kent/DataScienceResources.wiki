@@ -2,7 +2,7 @@
 
 ## Learning R (general)
 
-[Best Practices - Krista DeStasio](https://kdestasio.github.io/post/r_best_practices/) < br />
+[Best Practices - Krista DeStasio](https://kdestasio.github.io/post/r_best_practices/) <br />
 [R for Data Science](http://r4ds.had.co.nz/)  <br /> 
 [Stat 545](https://stat545.com/) <br />
 [Data Science with R: how do I start?](https://www.jessemaegan.com/post/data-science-with-r-how-do-i-start/)<br />
